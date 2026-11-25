@@ -1,0 +1,17 @@
+# Private: never commit
+privacy_denylist.txt
+.env
+.claude/settings.local.json
+
+# Obsidian app settings
+.obsidian/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / OS clutter
+.vscode/
+Thumbs.db
+desktop.ini
