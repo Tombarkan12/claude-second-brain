@@ -1,0 +1,7 @@
+# Copy to privacy_denylist.txt (gitignored) and replace with your own terms.
+# One term per line, case-insensitive. Lines starting with # are ignored.
+# Good candidates: your full name, partner/kids' names, street, town,
+# employer, personal email local-parts, phone numbers, account IDs.
+your-full-name
+your-street-name
+your-employer
