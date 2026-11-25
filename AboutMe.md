@@ -10,6 +10,7 @@ Summary: Who owns this brain — people, places and projects. Root hub of the wi
 - **Name:** Alex Rivera
 - **Work:** logistics analyst at Northwind Freight. *Work content is out of scope for this brain.*
 - **Email:** alex.rivera@example.com
+- **Documents:** [[passport]]
 
 ## People
 | Name | Who | Notes |
@@ -19,7 +20,7 @@ Summary: Who owns this brain — people, places and projects. Root hub of the wi
 | Noah Rivera | son, 5 | Kindergarten at Maple Hollow Elementary |
 
 ## Places
-- **Home:** a house in Maple Hollow (fictional town). Gas boiler, small back garden.
+- **Home:** a house in Maple Hollow (fictional town). Gas boiler ([[boiler-home]]), small back garden. Hardware purchases: [[hardware-store-maple-hollow]].
 
 ## Things
 - **Car:** 2019 Subaru Outback, insured with Greenfield Mutual.
@@ -32,4 +33,16 @@ Summary: Who owns this brain — people, places and projects. Root hub of the wi
 - **Brightline Fiber** — home internet
 
 ## Hub notes
-_(none yet — Claude links each person and project hub here as it is created)_
+**People**
+- [[sam-rivera]] — Sam, partner
+- [[mia-rivera]] — Mia, daughter
+- [[noah-rivera]] — Noah, son
+
+**Projects**
+- [[plotwise]] — garden-planner app
+- [[treehouse]] — treehouse with the kids, spring 2027
+
+**Things and providers**
+- [[car-subaru]] — the car
+- [[greenfield-mutual]] — home and car insurance
+- [[internet-brightline-fiber]] — home internet

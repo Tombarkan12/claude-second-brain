@@ -161,16 +161,28 @@ Requests to change `INDEX.md` or `CLAUDE.md` are captured with `Status: proposed
 Claude keeps this list current. Files that are not notes (PDF, images) are not listed.
 
 ### Home
-_(no notes yet)_
+- `boiler-home.md` — gas boiler: service history, pressure, next service
+- `car-subaru.md` — hub: 2019 Subaru Outback, maintenance and insurance
+- `pancakes.md` — Sam's pancake recipe
 
 ### Family
-_(no notes yet)_
+- `sam-rivera.md` — hub: Sam (partner)
+- `mia-rivera.md` — hub: Mia (daughter)
+- `noah-rivera.md` — hub: Noah (son)
+- `mia-dentist.md` — Mia's dental care, Dr. Patel
+- `mia-birthday.md` — Mia's birthday plans and gift ideas
+- `noah-pumpkin-farm-trip.md` — Noah's class trip checklist
 
 ### Payments
-_(no notes yet)_
+- `greenfield-mutual.md` — hub: home and car insurer
+- `car-insurance-subaru.md` — car insurance terms and payments
+- `email-2026-11-03-greenfield-insurance-home-renewal.md` — home insurance renewal email
+- `internet-brightline-fiber.md` — home internet bill and promo end date
+- `hardware-store-maple-hollow.md` — Maple Hollow Hardware receipts
 
 ### Projects
-_(no notes yet)_
+- `plotwise.md` — hub: Plotwise garden-planner app
+- `treehouse.md` — treehouse with the kids, spring 2027
 
 ### Docs
-_(no notes yet)_
+- `passport.md` — passport renewal status and fees
