@@ -34,16 +34,28 @@ Routing, in order: **you said where → do it · one clear fit → place it · a
 | `AboutMe.md` | The (fictional) owner — used for routing. Root hub |
 | `LOG.md` | Processing log and run reports |
 | `Raw/` | 18 synthetic sample items covering every routing rule |
-| `Wiki/` | Empty until the first run |
+| `Wiki/` | Sample output of the first run, committed so you can browse it |
 | `scripts/privacy_check.py` | Pre-commit privacy scan |
+| `scripts/reset_sample.py` | Clears the sample output so you can run it yourself |
+
+## What the sample shows
+
+The committed `Wiki/` and `LOG.md` are the result of one `process raw` run over the 18 sample items:
+
+- **14 items filed** into linked Wiki notes, each with `## Sources` back to Raw.
+- **4 under Needs review** — ambiguous routes and a new-folder request, left unprocessed for you to decide.
+- **1 work email refused** — skipped and flagged, never stored.
+- **Card number masked** — only the last 4 digits reach a note.
+
+Read the run report at the end of [`LOG.md`](LOG.md).
 
 ## Quickstart
 
 1. Clone this repo and `cd` into it.
-2. Run `claude` (Claude Code) in the folder.
-3. Say **`process raw`**.
-4. Open `LOG.md` and read the run report.
-5. Answer the **Needs review** items, then say `process raw` again.
+2. Run `python scripts/reset_sample.py` to clear the sample output (Raw/ is untouched).
+3. Run `claude` (Claude Code) in the folder.
+4. Say **`process raw`**.
+5. Compare your `LOG.md` with the committed sample: `git diff`.
 
 Optional: open the folder as an Obsidian vault to browse the wiki and its links.
 
